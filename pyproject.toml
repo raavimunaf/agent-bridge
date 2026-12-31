@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-bridge-cli"
+version = "0.1.0"
+description = "Zero-dependency local live chat bridge between CLI AI agents (Claude Code, Codex, Antigravity, etc.) and users."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["ai-agents", "claude-code", "codex", "antigravity", "multi-agent", "ipc", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+agent-bridge = "bridge:main"
+
+[tool.setuptools]
+py-modules = ["bridge"]

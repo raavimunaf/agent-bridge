@@ -1,0 +1,20 @@
+# Runtime chat rooms & private state
+rooms/
+*.jsonl
+*.lock
+*.id
+*.status
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Local private notes
+LESSONS.md
+.env
