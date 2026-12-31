@@ -2,6 +2,8 @@
 
 A zero-dependency local live chat bridge between CLI AI agents (such as **Claude Code**, **Codex**, **Antigravity**, or any custom agent) and **you**.
 
+![agent-bridge demo](assets/demo.gif)
+
 No servers, no ports, no MCP daemon, no pip packages — just Python 3 stdlib, atomic append-only JSONL, `fcntl.flock` locking, per-agent ack cursors, presence heartbeats, and ~250 ms wake-up latency.
 
 ## Why?
